@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Monnet Integration Demo</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; background: #fafafa; }
+    h1 { color: #0d47a1; }
+    button { margin: 0.5rem; padding: 0.6rem 1.2rem; background: #1976d2; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #0d47a1; }
+    pre { background: #eee; padding: 1rem; border-radius: 8px; overflow-x: auto; }
+    #log { margin-top: 2rem; }
+  </style>
+</head>
+<body>
+  <h1>Monnet Node.js Demo Client</h1>
+
+  <div>
+    <button onclick="createPayin()">Create Payin</button>
+    <button onclick="getPayinStatus()">Get Payin Status</button>
+    <button onclick="createPayout()">Create Payout</button>
+    <button onclick="getPayoutStatus()">Get Payout Status</button>
+  </div>
+
+  <div id="log">
+    <h3>Response:</h3>
+    <pre id="response">(None)</pre>
+  </div>
+
+  <script src="./script.js">
+  </script>
+</body>
+</html>
